@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 5 | 3 | 0 | 8 |
+| 6 | 3 | 0 | 9 |
 <!-- stats:end -->
 
 ## Problems
@@ -20,5 +20,6 @@ My solutions to LeetCode problems.
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Array, Two Pointers, Sorting, Quicksort, Bubble Sort | [Python3](Medium/0075-sort-colors/solution.py) |
 | 0121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | [C++](Easy/0121-best-time-to-buy-and-sell-stock/solution.cpp) |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Table, Sorting | [C++](Easy/0217-contains-duplicate/solution.cpp) |
+| 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [C++](Easy/0283-move-zeroes/solution.cpp) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Array, Hash Table, String, Counting | [C++](Easy/2053-kth-distinct-string-in-an-array/solution.cpp) |
 <!-- problems:end -->
