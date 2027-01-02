@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 12 | 3 | 0 | 15 |
+| 13 | 3 | 0 | 16 |
 <!-- stats:end -->
 
 ## Problems
@@ -23,6 +23,7 @@ My solutions to LeetCode problems.
 | 0121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | [C++](Easy/0121-best-time-to-buy-and-sell-stock/solution.cpp) |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [C++](Easy/0169-majority-element/solution.cpp) |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Table, Sorting | [C++](Easy/0217-contains-duplicate/solution.cpp) |
+| 0268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | [C++](Easy/0268-missing-number/solution.cpp) |
 | 0278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search, Interactive | [C++](Easy/0278-first-bad-version/solution.cpp) |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [C++](Easy/0283-move-zeroes/solution.cpp) |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | Graph Theory | [C++](Easy/1791-find-center-of-star-graph/solution.cpp) |
