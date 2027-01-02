@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 11 | 3 | 0 | 14 |
+| 12 | 3 | 0 | 15 |
 <!-- stats:end -->
 
 ## Problems
@@ -26,5 +26,6 @@ My solutions to LeetCode problems.
 | 0278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search, Interactive | [C++](Easy/0278-first-bad-version/solution.cpp) |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [C++](Easy/0283-move-zeroes/solution.cpp) |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | Graph Theory | [C++](Easy/1791-find-center-of-star-graph/solution.cpp) |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | Hash Table, String | [C++](Easy/1796-second-largest-digit-in-a-string/solution.cpp) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Array, Hash Table, String, Counting | [C++](Easy/2053-kth-distinct-string-in-an-array/solution.cpp) |
 <!-- problems:end -->
